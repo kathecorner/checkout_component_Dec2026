@@ -64,7 +64,7 @@ app.post("/payment-sessions", async (req, res) => {
           },
         },
         risk: {
-          enabled: false,
+          enabled: true, //3DS enable/disable
         },
         success_url: "https://chocomponent-fe2adcb3e02f.herokuapp.com/success.html",
         failure_url: "https://chocomponent-fe2adcb3e02f.herokuapp.com/failure.html",
