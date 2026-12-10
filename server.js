@@ -1,6 +1,7 @@
 const express = require("express");
 const fetch = require("node-fetch");
 const app = express();
+const PORT = process.env.PORT || 3000;
 
 app.use(express.static("public", { index: "cart.html" }));
 app.use(express.json());
@@ -26,14 +27,14 @@ app.post("/payment-sessions", async (req, res) => {
       body: JSON.stringify({
         amount,
         currency,
-        reference: "ORD-123A",
+        reference: "ORD-123AB",
         description: "Payment for iPhone cases",
         billing_descriptor: {
           name: "Jia Tsang",
           city: isHK ? "Hong Kong" : "Amsterdam",
         },
         customer: {
-          email: "sandiego032006@hotmail.com",
+          email: "sandiego033006@hotmail.com",
           name: "Jia Tsang",
         },
         shipping: {
@@ -93,6 +94,6 @@ app.post("/payment-sessions", async (req, res) => {
   res.status(request.status).send(parsedPayload);
 });
 
-app.listen(3000, () =>
-  console.log("Node server listening on port 3000: http://localhost:3000/")
-);
+app.listen(PORT, () => {
+  console.log(`Server running on port ${PORT}`);
+});
