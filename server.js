@@ -7,7 +7,7 @@ app.use(express.static("public", { index: "cart.html" }));
 app.use(express.json());
 
 // Insert your secret key here
-const SECRET_KEY = process.env.SECRETKEY || "sk_sbox_txpyg4zdo4pvb42jiag4dp4qcye";
+const SECRET_KEY = process.env.SECRETKEY;
 
 app.post("/payment-sessions", async (req, res) => {
   // Take region and currency from front, either NL or HK
