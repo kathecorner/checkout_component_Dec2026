@@ -64,14 +64,14 @@
   </div>
 
   <script>
-    // Read query parameters from the current URL
+    // Take url parameters, copied from exp repo
     const params = new URLSearchParams(window.location.search);
 
     const paymentId = params.get("cko-payment-id");
     const paymentSessionId = params.get("cko-payment-session-id");
     const sessionId = params.get("cko-session-id");
 
-    // Display them on the page if present (using textContent prevents XSS)
+    // Show them on the page frontend
     if (paymentId) document.getElementById("payment-id").textContent = paymentId;
     if (paymentSessionId) document.getElementById("payment-session-id").textContent = paymentSessionId;
     if (sessionId) document.getElementById("session-id").textContent = sessionId;
