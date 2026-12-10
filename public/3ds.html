@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta name="robots" content="noindex, nofollow, notranslate">
+    <meta name="google" content="nopagereadaloud">
+    <link rel="dns-prefetch" href="https://secure-devicefp-cte.visa.com">
+    <title>3DS Authentication</title>
+    <link rel="icon" href="data:;base64,iVBORw0KGgo=">
+
+    <link rel='stylesheet'
+        href='https://authentication-devices.sandbox.checkout.com/sessions-interceptor/3.54.0/css/interceptor.min.css'>
+</head>
+
+<body>
+    <svg id="SpinnerId" class="spinnerAlignment" version="1.1" xmlns="http://www.w3.org/2000/svg"
+        xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px" width="256px" height="168px" viewBox="0 0 256 168"
+        xml:space="preserve" style="display: block;">
+        <g id="spinner">
+            <path id="_x31_2" class="st0"
+                d="M153.2419,113.7225L153.2419,113.7225c-0.8157-1.4421-2.6461-1.95-4.0882-1.1343l-10.4449,5.9079 l2.9539,5.2225l10.4449-5.9079C153.5498,116.995,154.0576,115.1647,153.2419,113.7225z" />
+            <path id="_x31_1" class="st1"
+                d="M143.0052,103.1838L143.0052,103.1838c-1.4178-0.8573-3.2622-0.4029-4.1194,1.0149l-6.209,10.2688 l5.1344,3.1045l6.209-10.2688C144.8774,105.8854,144.423,104.0411,143.0052,103.1838z" />
+            <path id="_x31_0" class="st2"
+                d="M128,99L128,99c-1.6569,0-3,1.3431-3,3v12h6v-12C131,100.3431,129.6569,99,128,99z" />
+            <path id="_x39_" class="st3"
+                d="M113.7225,102.7581L113.7225,102.7581c-1.4421,0.8157-1.95,2.6461-1.1343,4.0882l5.9079,10.4449 l5.2225-2.954l-5.9079-10.4449C116.995,102.4502,115.1647,101.9424,113.7225,102.7581z" />
+            <path id="_x38_" class="st3"
+                d="M103.1838,112.9948L103.1838,112.9948c-0.8573,1.4178-0.4029,3.2622,1.0149,4.1195l10.2688,6.209 l3.1045-5.1344l-10.2688-6.209C105.8854,111.1226,104.0411,111.577,103.1838,112.9948z" />
+            <path id="_x37_" class="st3"
+                d="M99,128L99,128c0,1.6569,1.3431,3,3,3h12v-6h-12C100.3431,125,99,126.3431,99,128z" />
+            <path id="_x36_" class="st3"
+                d="M102.7581,142.2775L102.7581,142.2775c0.8157,1.4421,2.6461,1.95,4.0882,1.1342l10.4449-5.9079 l-2.954-5.2225l-10.4449,5.9079C102.4502,139.005,101.9424,140.8353,102.7581,142.2775z" />
+            <path id="_x35_" class="st3"
+                d="M112.9948,152.8162L112.9948,152.8162c1.4178,0.8573,3.2622,0.4029,4.1195-1.0149l6.209-10.2688 l-5.1344-3.1045l-6.209,10.2688C111.1226,150.1146,111.577,151.9589,112.9948,152.8162z" />
+            <path id="_x34_" class="st3"
+                d="M128,157L128,157c1.6569,0,3-1.3431,3-3v-12h-6v12C125,155.6569,126.3431,157,128,157z" />
+            <path id="_x33_" class="st3"
+                d="M142.2775,153.2419L142.2775,153.2419c1.4421-0.8157,1.95-2.6461,1.1342-4.0882l-5.9079-10.4449 l-5.2225,2.9539l5.9079,10.4449C139.005,153.5498,140.8353,154.0576,142.2775,153.2419z" />
+            <path id="_x32_" class="st3"
+                d="M152.8162,143.0052L152.8162,143.0052c0.8573-1.4178,0.4029-3.2622-1.0149-4.1194l-10.2688-6.209 l-3.1045,5.1344l10.2688,6.209C150.1146,144.8774,151.9589,144.423,152.8162,143.0052z" />
+            <path id="_x31_" d="M157,128L157,128c0-1.6569-1.3431-3-3-3h-12v6h12C155.6569,131,157,129.6569,157,128z" />
+        </g>
+    </svg>
+    <img
+        id="schemeLogo"
+        src="https://authentication-devices.sandbox.checkout.com/sessions-interceptor/images/schemes/visa.svg"
+        style="margin: auto; display: block; width: 150px; height: auto;" alt="Scheme Logo"
+    />
+    <p id="loadTextId" style="text-align: center; margin-top: 24px; font-size: 16px; display: none"></p>
+    <div class="main-div" id="cardholderInfoId" style="display: none;"></div>
+    <script src='https://authentication-devices.sandbox.checkout.com/sessions-interceptor/3.54.0/js/interceptor.min.js'>
+    </script>
+    <script>
+        CKO3DS.configure({
+            transactionId: 'ff6466f8-38e4-4894-bbcb-ad5f15f6ddaa',
+            correlationId: '40d64ed6-bf11-4007-a2d1-1831018f158c',
+            sessionId: 'sid_ljc3rfybblhi3kjhlrehjwijde',
+            isDatadogJsLoggingEnabled: ('True'),
+            merchant: 'CHECKOUT',
+            clientId: 'cli_bfh23x5ssijudmyt3ihvlhxrqi',
+            merchantAccountId: '',
+            processingChannelId: 'pc_2vhgz2ikd6hele43rwcgvwuqju',
+            status: 'pending',
+            scheme: 'visa',
+            protocolVersion: '2.2.0',
+            threeDsMethodUrl: 'https://sessions-ext.cko-sbox.ckotech.co/simulator/acs/3ds-method',
+            statusReason: '',
+            responseCode: '',
+            acsUrl: '',
+            authenticationPlatform: 'checkout',
+            datadogConfig: {
+                clientToken: 'pub75c354e3048939851294524610e995d5',
+                site: 'datadoghq.eu',
+                pool: 'Sandbox - Green',
+                source: 'authentication',
+                service: 'Sessions.Interceptor.Js',
+                environment: 'Sandbox - Green',
+            },
+            isMultilingualSupportEnabled: 'False' === 'True',
+            isSinglePageApplicationEnabled: 'False' === 'True',
+            customFeatures: {
+                isDcapAllowed: 'False' === 'True',
+                visaPasskeyEnabled: 'False' === 'True',
+            },
+        });
+
+        CKO3DS.common.setPreventBrowserRefreshText({
+            multilingualSupportFeatureFlag: 'False' === 'True',
+            loadTextElementId: 'loadTextId',
+        });
+
+        CKO3DS.load.getMethodCompletionIndicator(
+            'ff6466f8-38e4-4894-bbcb-ad5f15f6ddaa',
+            'https://sessions-ext.cko-sbox.ckotech.co/simulator/acs/3ds-method',
+            'https://authentication-devices.sandbox.checkout.com/sessions-interceptor/3ds-method-notification?s=sid_ljc3rfybblhi3kjhlrehjwijde',
+            function (response) {
+                CKO3DS.load.executeMethodCompletionIndicatorCallback({
+                    response,
+                    transactionId: 'ff6466f8-38e4-4894-bbcb-ad5f15f6ddaa',
+                    actionUrl: '/sessions-interceptor/sid_ljc3rfybblhi3kjhlrehjwijde/device-information',
+                    sessionId: 'sid_ljc3rfybblhi3kjhlrehjwijde',
+                    correlationId: '40d64ed6-bf11-4007-a2d1-1831018f158c',
+                    enableSinglePageApplication: 'False' === 'True',
+                    messageVersion: '2.2.0',
+                    failureUrl: 'https://api.sandbox.checkout.com/3ds/sid_ljc3rfybblhi3kjhlrehjwijde',
+                    verifyConfiguration: {
+                        baseUrl: 'https://authentication-devices.sandbox.checkout.com/sessions-interceptor',
+                        retryFrequencyInMs: '15000',
+                        retryMaximumTries: '64',
+                        featureIsEnabled: 'True' === 'True',
+                        verifyUrl: 'https://authentication-devices.sandbox.checkout.com/sessions-interceptor/sid_ljc3rfybblhi3kjhlrehjwijde/verify',
+                    },
+                    longVerifyConfiguration: {
+                        baseUrl: 'https://authentication-devices.sandbox.checkout.com/sessions-interceptor',
+                        retryFrequencyInMs: '7000',
+                        longVerifyUrl: 'https://authentication-devices.sandbox.checkout.com/sessions-interceptor/sid_ljc3rfybblhi3kjhlrehjwijde/long-verify',
+                    },
+                    customFeatures: {
+                        isDcapAllowed: 'False' === 'True',
+                        visaPasskeyEnabled: 'False' === 'True',
+                    },
+                    visaVdiConfiguration: {
+                        url: 'https://secure-devicefp-cte.visa.com/56DF03ECE76847568604A1FC7CAD6789',
+                        clientId: 'C9878E6F9CB031BBDFF6AA58A877C853',
+                        productCode: '08A91092E20B32C7F236D223163C6E65',
+                    },
+                });
+            }
+        );
+    </script>
+</body>
+<noscript>
+    Please enable Javascript and try again.
+</noscript>
+
+</html>

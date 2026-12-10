@@ -1,0 +1,17 @@
+{
+  "name": "flow-components-example",
+  "version": "1.0.0",
+  "description": "An example Flow implementation",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "author": "checkout.com",
+  "license": "ISC",
+  "dependencies": {
+    "@checkout.com/checkout-web-components": "^2.1.0",
+    "dotenv": "^18.0.10",
+    "express": "^4.22.3",
+    "node-fetch": "^2.6.12"
+  }
+}
