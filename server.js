@@ -7,10 +7,10 @@ app.use(express.static("public", { index: "cart.html" }));
 app.use(express.json());
 
 // Insert your secret key here
-const SECRET_KEY = "sk_sbox_txpyg4zdo4pvb42jiag4dp4qcye";
+const SECRET_KEY = process.env.SECRETKEY || "sk_sbox_txpyg4zdo4pvb42jiag4dp4qcye";
 
 app.post("/payment-sessions", async (req, res) => {
-  // Determine currency, amount, and country from NL or HK
+  // Take region and currency from front, either NL or HK
   const isHK = req.body.region === "HK";
   const currency = isHK ? "HKD" : "EUR";
   const amount = isHK ? 80000 : 10000;
@@ -27,7 +27,7 @@ app.post("/payment-sessions", async (req, res) => {
       body: JSON.stringify({
         amount,
         currency,
-        reference: "ORD-123AB",
+        reference: "ORD-123A",
         description: "Payment for iPhone cases",
         billing_descriptor: {
           name: "Jia Tsang",
