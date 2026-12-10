@@ -66,8 +66,8 @@ app.post("/payment-sessions", async (req, res) => {
         risk: {
           enabled: true,
         },
-        success_url: "http://localhost:3000/success.html",
-        failure_url: "http://localhost:3000/failure.html",
+        success_url: "https://chocomponent-fe2adcb3e02f.herokuapp.com/success.html",
+        failure_url: "https://chocomponent-fe2adcb3e02f.herokuapp.com/failure.html",
         metadata: {},
         items: [
           {
